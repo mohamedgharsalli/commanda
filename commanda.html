@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commanda — Page de commande WhatsApp</title>
+<style>
+:root{--navy:#0B3C6C;--teal:#159A8C;--bg:#f4f7f9;--card:#fff;--txt:#1c2b36;--mut:#6b7c88}
+*{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body{background:var(--bg);color:var(--txt);padding-bottom:90px}
+header{background:linear-gradient(135deg,var(--navy),var(--teal));color:#fff;padding:22px 16px;text-align:center}
+header h1{font-size:26px}header p{opacity:.9;font-size:14px;margin-top:4px}
+.wrap{max-width:560px;margin:0 auto;padding:14px}
+.tabs{display:flex;gap:8px;margin:12px 0}
+.tabs button{flex:1;padding:11px;border:0;border-radius:12px;background:#dde7ec;font-weight:600;cursor:pointer}
+.tabs button.on{background:var(--navy);color:#fff}
+.card{background:var(--card);border-radius:14px;padding:14px;margin-bottom:12px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.card h3{margin-bottom:10px;color:var(--navy)}
+label{font-size:13px;color:var(--mut);display:block;margin:8px 0 3px}
+input,select{width:100%;padding:10px;border:1px solid #cfdde5;border-radius:10px;font-size:15px}
+.btn{background:var(--teal);color:#fff;border:0;border-radius:12px;padding:12px 16px;font-weight:700;cursor:pointer;width:100%;font-size:15px}
+.btn.navy{background:var(--navy)}.btn.ghost{background:#e7eff3;color:var(--navy)}
+.prod{display:flex;gap:12px;align-items:center}
+.prod .em{font-size:34px;width:56px;height:56px;background:#eef5f3;border-radius:12px;display:flex;align-items:center;justify-content:center;flex:none}
+.prod .inf{flex:1}.prod .nm{font-weight:700}.prod .pr{color:var(--teal);font-weight:800}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:34px;height:34px;border-radius:50%;border:0;background:var(--navy);color:#fff;font-size:18px;cursor:pointer}
+.qty b{min-width:18px;text-align:center}
+.del{background:none;border:0;color:#c0392b;font-size:18px;cursor:pointer}
+#cartbar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #dde7ec;padding:12px 16px;display:none}
+#cartbar .in{max-width:560px;margin:0 auto;display:flex;gap:12px;align-items:center}
+#cartbar .tot{font-weight:800;font-size:17px;flex:1}
+.wa{background:#25D366!important}
+.small{font-size:12.5px;color:var(--mut);line-height:1.5}
+.hide{display:none}
+#sharelink{word-break:break-all;background:#eef5f3;padding:10px;border-radius:10px;font-size:12.5px}
+</style>
+</head>
+<body>
+<header><h1 id="shopTitle">🛍️ Commanda</h1><p id="shopSub">Commandez en 1 minute, la commande arrive sur WhatsApp</p></header>
+<div class="wrap">
+  <div class="tabs" id="tabs">
+    <button id="tabShop" class="on" onclick="show('shop')">🛒 Boutique</button>
+    <button id="tabAdmin" onclick="show('admin')">⚙️ Gérer ma boutique</button>
+  </div>
+
+  <div id="viewShop">
+    <div id="products"></div>
+    <p class="small" style="text-align:center">Paiement à la livraison · Commande par WhatsApp</p>
+  </div>
+
+  <div id="viewAdmin" class="hide">
+    <div class="card"><h3>Ma boutique</h3>
+      <label>Nom de la boutique</label><input id="fName">
+      <label>Numéro WhatsApp (avec indicatif, ex. 21698123456)</label><input id="fWa" inputmode="tel">
+      <label>Frais de livraison (DT)</label><input id="fDel" type="number" min="0" step="0.5">
+      <div style="height:10px"></div><button class="btn navy" onclick="saveShop()">Enregistrer</button>
+    </div>
+    <div class="card"><h3>Ajouter un produit</h3>
+      <label>Nom</label><input id="pName" placeholder="Ex. Robe d'hiver">
+      <label>Prix (DT)</label><input id="pPrice" type="number" min="0" step="0.5">
+      <label>Emoji</label><input id="pEmoji" placeholder="👗" maxlength="4">
+      <label>Options (tailles/couleurs, séparées par virgule — optionnel)</label><input id="pOpts" placeholder="S, M, L, XL">
+      <div style="height:10px"></div><button class="btn" onclick="addProduct()">+ Ajouter</button>
+    </div>
+    <div class="card"><h3>Mes produits</h3><div id="adminList"></div></div>
+    <div class="card"><h3>🔗 Lien à partager à vos clients</h3>
+      <p class="small">Mettez ce lien dans votre page Facebook / bio Instagram. Le client ouvre, choisit, et la commande vous arrive sur WhatsApp.</p>
+      <div style="height:8px"></div><div id="sharelink"></div>
+      <div style="height:8px"></div><button class="btn ghost" onclick="copyLink()">Copier le lien</button>
+    </div>
+  </div>
+</div>
+
+<div id="cartbar"><div class="in">
+  <div class="tot" id="cartTot"></div>
+  <button class="btn wa" style="width:auto;padding:12px 20px" onclick="checkout()">Commander sur WhatsApp ✅</button>
+</div></div>
+
+<script>
+const DEMO={name:"CHIC boutique — Sidi Bouzid",wa:"21600000000",del:7,products:[
+ {n:"Robe d'hiver longue",p:89,e:"👗",o:["S","M","L","XL"]},
+ {n:"Abaya brodée",p:120,e:"🧕",o:["M","L","XL"]},
+ {n:"Ensemble 2 pièces",p:75,e:"👚",o:["S","M","L"]},
+ {n:"Hijab premium",p:25,e:"🧣",o:["Noir","Beige","Rose"]},
+ {n:"Sac à main",p:65,e:"👜",o:[]}]};
+let shop, cart={};
+function load(){
+  const h=location.hash.match(/#s=([A-Za-z0-9\-_]+)/);
+  if(h){try{shop=JSON.parse(decodeURIComponent(escape(atob(h[1].replace(/-/g,'+').replace(/_/g,'/')))));document.getElementById('tabs').style.display='none';return}catch(e){}}
+  shop=JSON.parse(localStorage.getItem('commanda')||'null')||JSON.parse(JSON.stringify(DEMO));
+}
+function persist(){localStorage.setItem('commanda',JSON.stringify(shop))}
+function enc(){return btoa(unescape(encodeURIComponent(JSON.stringify(shop)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
+function show(v){
+  document.getElementById('viewShop').classList.toggle('hide',v!=='shop');
+  document.getElementById('viewAdmin').classList.toggle('hide',v!=='admin');
+  document.getElementById('tabShop').classList.toggle('on',v==='shop');
+  document.getElementById('tabAdmin').classList.toggle('on',v==='admin');
+  if(v==='admin')fillAdmin();
+}
+function render(){
+  document.getElementById('shopTitle').textContent='🛍️ '+shop.name;
+  const box=document.getElementById('products');box.innerHTML='';
+  shop.products.forEach((p,i)=>{
+    const c=cart[i]||{q:0,o:p.o&&p.o[0]};
+    const d=document.createElement('div');d.className='card prod';
+    d.innerHTML=`<div class="em">${p.e||'🛍️'}</div><div class="inf"><div class="nm">${p.n}</div>
+      <div class="pr">${p.p} DT</div>
+      ${p.o&&p.o.length?`<select onchange="setOpt(${i},this.value)" style="margin-top:6px">${p.o.map(o=>`<option ${o===c.o?'selected':''}>${o}</option>`).join('')}</select>`:''}
+      </div><div class="qty"><button onclick="chg(${i},-1)">−</button><b>${c.q}</b><button onclick="chg(${i},1)">+</button></div>`;
+    box.appendChild(d);
+  });
+  updateBar();
+}
+function setOpt(i,v){cart[i]=cart[i]||{q:0};cart[i].o=v}
+function chg(i,d){cart[i]=cart[i]||{q:0,o:shop.products[i].o&&shop.products[i].o[0]};cart[i].q=Math.max(0,cart[i].q+d);render()}
+function totals(){let t=0,n=0;for(const i in cart){t+=cart[i].q*shop.products[i].p;n+=cart[i].q}return{t,n}}
+function updateBar(){
+  const{t,n}=totals(),bar=document.getElementById('cartbar');
+  bar.style.display=n?'block':'none';
+  document.getElementById('cartTot').textContent=`${n} article(s) · ${t} DT + livraison ${shop.del} DT = ${t+ +shop.del} DT`;
+}
+function checkout(){
+  const{t}=totals();let lines=[`Bonjour ${shop.name} 👋 Je veux commander :`];
+  for(const i in cart){if(cart[i].q>0){const p=shop.products[i];
+    lines.push(`• ${p.n}${cart[i].o?' ('+cart[i].o+')':''} × ${cart[i].q} = ${p.p*cart[i].q} DT`)}}
+  lines.push(`Livraison : ${shop.del} DT`,`Total : ${t+ +shop.del} DT`,'Nom : ','Adresse : ','Téléphone : ');
+  window.open('https://wa.me/'+shop.wa.replace(/\D/g,'')+'?text='+encodeURIComponent(lines.join('\n')),'_blank');
+}
+function fillAdmin(){
+  fName.value=shop.name;fWa.value=shop.wa;fDel.value=shop.del;
+  const l=document.getElementById('adminList');l.innerHTML='';
+  shop.products.forEach((p,i)=>{const d=document.createElement('div');d.className='prod';d.style.padding='6px 0';
+    d.innerHTML=`<div class="em" style="width:42px;height:42px;font-size:24px">${p.e||'🛍️'}</div>
+    <div class="inf"><div class="nm">${p.n}</div><div class="pr">${p.p} DT</div></div>
+    <button class="del" onclick="delProduct(${i})">🗑️</button>`;l.appendChild(d)});
+  document.getElementById('sharelink').textContent=location.origin+location.pathname+'#s='+enc();
+}
+function saveShop(){shop.name=fName.value.trim()||shop.name;shop.wa=fWa.value.trim();shop.del=+fDel.value||0;persist();render();fillAdmin();alert('Boutique enregistrée ✅')}
+function addProduct(){
+  if(!pName.value.trim()||!pPrice.value)return alert('Nom et prix obligatoires');
+  shop.products.push({n:pName.value.trim(),p:+pPrice.value,e:pEmoji.value.trim()||'🛍️',
+    o:pOpts.value.split(',').map(s=>s.trim()).filter(Boolean)});
+  pName.value=pPrice.value=pEmoji.value=pOpts.value='';persist();render();fillAdmin();
+}
+function delProduct(i){shop.products.splice(i,1);cart={};persist();render();fillAdmin()}
+function copyLink(){navigator.clipboard.writeText(document.getElementById('sharelink').textContent);alert('Lien copié ✅')}
+load();render();
+</script>
+</body>
+</html>
