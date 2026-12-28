@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tout Sans Gluten — Kasserine | Commande WhatsApp</title>
+<meta name="description" content="Baguette, mini pain, youyou et mix tout usage sans gluten à Kasserine. Commandez en une minute sur WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FFF8EC;--paper:#FFFDF8;--ink:#2B1A0E;--mut:#8A6F55;--yellow:#F5B301;--orange:#E86A17;--orange-d:#C4520A;--line:#F0DFC2;--wa:#1FAF55;--wa-d:#147A3C;--shadow:0 22px 48px rgba(122,66,8,.14),0 4px 14px rgba(122,66,8,.07)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--ink);font-family:"Outfit",system-ui,sans-serif;padding-bottom:118px;-webkit-font-smoothing:antialiased}
+button{font-family:inherit;cursor:pointer}
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 85% -10%,#FFD34D 0%,#F5B301 34%,#E86A17 78%,#C4520A 100%);color:#fff}
+.hero .ring{position:absolute;border:1.5px solid rgba(255,255,255,.28);border-radius:50%}
+.hero .r1{width:340px;height:340px;right:-130px;top:-150px}
+.hero .r2{width:520px;height:520px;right:-240px;top:-260px;border-color:rgba(255,255,255,.16)}
+.hero .r3{width:190px;height:190px;left:-90px;bottom:-110px}
+.hero .in{position:relative;max-width:760px;margin:0 auto;padding:34px 22px 40px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.02em;font-size:14.5px}
+.logo .mark{width:44px;height:44px;border-radius:50%;background:#FFF8EC;color:var(--orange-d);display:grid;place-items:center;font-family:"Fraunces",serif;font-weight:700;font-size:17px;box-shadow:0 8px 20px rgba(90,40,0,.22)}
+.badge{font-size:10.5px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;background:rgba(43,26,14,.32);border:1px solid rgba(255,255,255,.35);padding:8px 13px;border-radius:999px;white-space:nowrap}
+.hero h1{font-family:"Fraunces",serif;font-weight:600;font-size:clamp(42px,11vw,68px);line-height:1.02;margin:38px 0 14px;letter-spacing:-.015em;text-shadow:0 3px 24px rgba(90,40,0,.25)}
+.hero h1 em{font-style:italic;color:#FFF3D6}
+.hero p.lead{font-size:16.5px;line-height:1.65;color:rgba(255,255,255,.94);max-width:470px;font-weight:500}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:26px}
+.btn{border:0;border-radius:999px;padding:15px 24px;font-size:15px;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;gap:9px;transition:transform .15s ease,box-shadow .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-dark{background:var(--ink);color:#FFF3D6;box-shadow:0 14px 30px rgba(43,26,14,.35)}
+.btn-ghost{background:rgba(255,255,255,.16);color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:32px;border-top:1px solid rgba(255,255,255,.35);padding-top:18px}
+.trust div{padding-right:12px}
+.trust b{font-family:"Fraunces",serif;font-size:21px;display:block;line-height:1.1}
+.trust span{font-size:11.5px;font-weight:600;color:rgba(255,255,255,.88);line-height:1.4;display:block;margin-top:3px}
+.marquee{background:var(--ink);color:#FFD34D;overflow:hidden;padding:11px 0;font-size:11.5px;font-weight:800;letter-spacing:.26em;text-transform:uppercase;white-space:nowrap}
+.marquee .track{display:inline-block;animation:slide 26s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:24px 0 6px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:15px 14px 13px;box-shadow:0 6px 18px rgba(122,66,8,.05)}
+.step b{font-family:"Fraunces",serif;font-size:20px;color:var(--orange);display:block;margin-bottom:4px}
+.step span{font-size:12.5px;line-height:1.45;color:var(--mut);font-weight:600;display:block}
+.head{display:flex;align-items:baseline;justify-content:space-between;margin:30px 2px 14px}
+.head h2{font-family:"Fraunces",serif;font-weight:600;font-size:30px;letter-spacing:-.01em}
+.head span{font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
+.tabs{display:flex;gap:8px;margin:0 0 16px;overflow-x:auto;padding-bottom:2px}
+.tabs button{border:1.5px solid var(--line);background:var(--paper);color:var(--mut);border-radius:999px;padding:10px 18px;font-size:13.5px;font-weight:700;white-space:nowrap}
+.tabs button.on{background:var(--ink);border-color:var(--ink);color:#FFD34D}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.art{aspect-ratio:4/3;display:grid;place-items:center;position:relative}
+.art svg{width:90%;height:auto;filter:drop-shadow(0 14px 18px rgba(122,66,8,.22))}
+.tag{position:absolute;top:12px;left:12px;background:var(--ink);color:#FFD34D;font-size:9.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+.body{padding:15px 16px 17px;display:flex;flex-direction:column;gap:5px;flex:1}
+.body h3{font-size:16.5px;font-weight:800;line-height:1.25}
+.body p{font-size:12.5px;line-height:1.5;color:var(--mut);font-weight:500;flex:1}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:9px}
+.price{font-family:"Fraunces",serif;font-size:24px;font-weight:700}
+.price small{font-size:12px;color:var(--orange);font-weight:800;letter-spacing:.08em}
+.add{border:0;background:linear-gradient(135deg,var(--yellow),var(--orange));color:#fff;border-radius:999px;padding:11px 17px;font-size:13.5px;font-weight:800;box-shadow:0 10px 22px rgba(232,106,23,.35)}
+.add:active{transform:scale(.96)}
+.qty{display:none;align-items:center;gap:4px;background:var(--ink);border-radius:999px;padding:4px}
+.qty button{width:32px;height:32px;border:0;border-radius:50%;background:rgba(255,255,255,.14);color:#FFD34D;font-size:17px;font-weight:800;line-height:1}
+.qty b{color:#fff;min-width:22px;text-align:center;font-size:15px}
+.card.incart .add{display:none}
+.card.incart .qty{display:inline-flex}
+.note{margin:26px 0 0;background:#FFF1D6;border:1px dashed #E8B34B;border-radius:18px;padding:16px 18px;font-size:13.5px;line-height:1.6;color:#7A4A08;font-weight:600}
+.foot{margin:34px 0 8px;text-align:center;color:var(--mut);font-size:12.5px;line-height:1.7;font-weight:600}
+.foot b{color:var(--ink)}
+.bar{position:fixed;left:14px;right:14px;bottom:14px;max-width:732px;margin:0 auto;background:var(--ink);color:#fff;border-radius:22px;padding:14px 16px;display:none;align-items:center;gap:14px;box-shadow:0 24px 50px rgba(43,26,14,.42);z-index:40}
+.bar.show{display:flex}
+.bar .tot{flex:1}
+.bar .tot b{font-family:"Fraunces",serif;font-size:23px;display:block;line-height:1.05}
+.bar .tot span{font-size:11.5px;color:rgba(255,255,255,.72);font-weight:600}
+.bar button{border:0;background:var(--wa);color:#fff;border-radius:999px;padding:15px 22px;font-size:15px;font-weight:800;box-shadow:0 12px 26px rgba(31,175,85,.4)}
+.sheet{position:fixed;inset:0;background:rgba(43,26,14,.55);backdrop-filter:blur(3px);display:none;z-index:50}
+.sheet.open{display:block}
+.panel{position:absolute;left:0;right:0;bottom:0;max-width:760px;margin:0 auto;background:var(--paper);border-radius:28px 28px 0 0;padding:24px 22px 30px;max-height:88vh;overflow-y:auto;animation:up .28s ease}
+@keyframes up{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+.panel h2{font-family:"Fraunces",serif;font-size:27px;font-weight:600;margin-bottom:4px}
+.panel .sub{color:var(--mut);font-size:13.5px;font-weight:600;margin-bottom:18px}
+.line{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;font-weight:600}
+.line span{color:var(--mut)}
+.line.total{border-bottom:0;font-size:17px;font-weight:800;padding-top:14px}
+.line.total b{font-family:"Fraunces",serif;font-size:24px}
+.seg{display:flex;background:#F7EAD2;border-radius:999px;padding:4px;margin:18px 0 14px}
+.seg button{flex:1;border:0;background:transparent;border-radius:999px;padding:12px 8px;font-size:14px;font-weight:800;color:var(--mut)}
+.seg button.on{background:var(--ink);color:#FFD34D}
+label{display:block;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin:14px 0 7px}
+input,textarea{width:100%;border:1.5px solid var(--line);background:#fff;border-radius:14px;padding:14px 15px;font-family:inherit;font-size:15.5px;color:var(--ink);outline:none}
+input:focus,textarea:focus{border-color:var(--orange)}
+.send{width:100%;border:0;background:var(--wa);color:#fff;border-radius:999px;padding:17px;font-size:16.5px;font-weight:800;margin-top:22px;box-shadow:0 16px 34px rgba(31,175,85,.38)}
+.close{width:100%;border:0;background:transparent;color:var(--mut);font-size:14px;font-weight:700;padding:13px;margin-top:4px}
+.toast{position:fixed;top:16px;left:50%;transform:translate(-50%,-80px);background:var(--ink);color:#FFD34D;font-size:13.5px;font-weight:700;padding:12px 20px;border-radius:999px;z-index:60;transition:transform .3s ease;box-shadow:0 16px 36px rgba(43,26,14,.35);white-space:nowrap}
+.toast.show{transform:translate(-50%,0)}
+@media(max-width:420px){.grid{gap:11px}.body{padding:13px 13px 15px}.add{padding:10px 13px}.trust b{font-size:18px}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+  <div class="in">
+    <div class="top">
+      <div class="logo"><span class="mark">TG</span><span>Tout Sans Gluten</span></div>
+      <span class="badge">Kasserine</span>
+    </div>
+    <h1>Le goût du pain,<br><em>sans le gluten.</em></h1>
+    <p class="lead">Baguette croustillante, mini pains, youyou dorés et mix tout usage — préparés à Kasserine, commandés en une minute sur WhatsApp.</p>
+    <div class="cta">
+      <a class="btn btn-dark" href="#articles">Voir les articles</a>
+      <a class="btn btn-ghost" href="https://wa.me/21653314369?text=Bonjour%20Tout%20Sans%20Gluten%2C%20je%20veux%20commander." target="_blank" rel="noopener">WhatsApp direct</a>
+    </div>
+    <div class="trust">
+      <div><b>100%</b><span>sans gluten, sans compromis</span></div>
+      <div><b>1 min</b><span>pour envoyer votre commande</span></div>
+      <div><b>À la livraison</b><span>paiement simple, sans application</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee"><span class="track">Baguette sans gluten &nbsp;·&nbsp; Mini pain &nbsp;·&nbsp; Youyou &nbsp;·&nbsp; Mix tout usage &nbsp;·&nbsp; Kasserine &nbsp;·&nbsp; Baguette sans gluten &nbsp;·&nbsp; Mini pain &nbsp;·&nbsp; Youyou &nbsp;·&nbsp; Mix tout usage &nbsp;·&nbsp; Kasserine &nbsp;·&nbsp; </span></div>
+
+<main class="wrap">
+  <section class="steps">
+    <div class="step"><b>01</b><span>Choisissez vos articles et les quantités</span></div>
+    <div class="step"><b>02</b><span>Envoyez la commande sur WhatsApp</span></div>
+    <div class="step"><b>03</b><span>Payez à la livraison, en toute simplicité</span></div>
+  </section>
+
+  <div class="head" id="articles"><h2>Nos articles</h2><span id="count"></span></div>
+  <nav class="tabs" id="tabs">
+    <button class="on" data-cat="all">Tout</button>
+    <button data-cat="pains">Pains</button>
+    <button data-cat="sale">Salé</button>
+    <button data-cat="douceurs">Douceurs</button>
+    <button data-cat="epicerie">Épicerie</button>
+  </nav>
+  <section class="grid" id="grid"></section>
+
+  <section class="steps" style="margin-top:26px">
+    <div class="step"><b>Adresse</b><span>شارع الدولاب، دورة قهوة الرواق، القصرين</span></div>
+    <div class="step"><b>Livraison</b><span>Kasserine centre : 2 DT<br>Toute la Tunisie : 8 DT</span></div>
+    <div class="step"><b>Pour qui ?</b><span>Sans gluten, sans sucre et sans lactose — cœliaques, diabétiques, intolérants</span></div>
+  </section>
+  <p class="note">Page d'essai gratuit 7 jours, construite à partir de la page Facebook de Tout Sans Gluten : prix relevés sur leurs publications, à confirmer avec la liste complète. La commande arrive directement sur leur WhatsApp.</p>
+
+  <footer class="foot">
+    <b>Tout Sans Gluten — Kasserine</b><br>
+    Commandes WhatsApp : 53 314 369<br>
+    Page de commande Commanda
+  </footer>
+</main>
+
+<div class="bar" id="bar">
+  <div class="tot"><b id="barTotal">0 DT</b><span id="barCount">0 article</span></div>
+  <button id="openSheet">Commander</button>
+</div>
+
+<div class="sheet" id="sheet">
+  <div class="panel">
+    <h2>Votre commande</h2>
+    <p class="sub">Elle partira complète sur le WhatsApp de Tout Sans Gluten.</p>
+    <div id="lines"></div>
+    <div class="seg" id="seg">
+      <button class="on" data-mode="Livraison Kasserine centre" data-fee="2">Kasserine centre (+2 DT)</button>
+      <button data-mode="Livraison toute la Tunisie" data-fee="8">Toute la Tunisie (+8 DT)</button>
+      <button data-mode="Retrait sur place" data-fee="0">Retrait</button>
+    </div>
+    <label for="name">Votre nom</label>
+    <input id="name" placeholder="Ex : Amine" autocomplete="name">
+    <label for="phone">Votre numéro</label>
+    <input id="phone" placeholder="Ex : 20 000 000" inputmode="tel" autocomplete="tel">
+    <label for="addr" id="addrLabel">Adresse de livraison</label>
+    <textarea id="addr" rows="2" placeholder="Quartier, rue, repère…"></textarea>
+    <button class="send" id="send">Envoyer sur WhatsApp</button>
+    <button class="close" id="closeSheet">Continuer mes achats</button>
+  </div>
+</div>
+
+<div class="toast" id="toast">Ajouté au panier</div>
+
+<script>
+const WA = "21653314369";
+let DELIVERY = 2;
+const ART = {
+  baguette:'<svg viewBox="0 0 220 130"><rect x="18" y="48" width="184" height="38" rx="19" fill="#E8A33D"/><rect x="18" y="48" width="184" height="16" rx="8" fill="#F4BE63"/><g stroke="#B96F14" stroke-width="5" stroke-linecap="round"><path d="M58 58l14 12"/><path d="M96 58l14 12"/><path d="M134 58l14 12"/><path d="M168 58l12 11"/></g></svg>',
+  mini:'<svg viewBox="0 0 220 130"><g><ellipse cx="70" cy="78" rx="46" ry="30" fill="#E8A33D"/><ellipse cx="70" cy="68" rx="40" ry="22" fill="#F4BE63"/><path d="M44 66q26-12 52 0" stroke="#B96F14" stroke-width="5" fill="none" stroke-linecap="round"/></g><g><ellipse cx="152" cy="84" rx="42" ry="27" fill="#D98E26"/><ellipse cx="152" cy="75" rx="36" ry="19" fill="#EFAC4A"/><path d="M128 73q24-10 48 0" stroke="#A55F0E" stroke-width="5" fill="none" stroke-linecap="round"/></g></svg>',
+  youyou:'<svg viewBox="0 0 220 130"><g fill="none" stroke-width="17"><circle cx="72" cy="66" r="30" stroke="#E8A33D"/><circle cx="148" cy="66" r="30" stroke="#D98E26"/></g><g fill="#FFF3D6"><circle cx="56" cy="48" r="3.4"/><circle cx="84" cy="44" r="3.4"/><circle cx="92" cy="76" r="3.4"/><circle cx="132" cy="48" r="3.4"/><circle cx="164" cy="52" r="3.4"/><circle cx="142" cy="88" r="3.4"/></g></svg>',
+  mix:'<svg viewBox="0 0 220 130"><path d="M72 26h76l8 82a8 8 0 0 1-8 8H72a8 8 0 0 1-8-8z" fill="#FFF3D6"/><path d="M72 26h76l2.4 24H69.6z" fill="#E86A17"/><circle cx="110" cy="82" r="21" fill="#F5B301"/><text x="110" y="88" text-anchor="middle" font-family="Fraunces,serif" font-weight="700" font-size="15" fill="#2B1A0E">MIX</text></svg>',
+  fricassee:'<svg viewBox="0 0 220 130"><ellipse cx="110" cy="70" rx="72" ry="40" fill="#E8A33D"/><ellipse cx="110" cy="62" rx="72" ry="38" fill="#F4BE63"/><path d="M42 66q68 26 136 0" stroke="#B96F14" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="86" cy="58" r="7" fill="#FFF3D6"/><circle cx="122" cy="54" r="6" fill="#C4520A"/><circle cx="146" cy="62" r="5" fill="#7A9A3D"/></svg>',
+  gateau:'<svg viewBox="0 0 220 130"><rect x="48" y="44" width="124" height="62" rx="8" fill="#8A4B1F"/><rect x="48" y="44" width="124" height="18" rx="8" fill="#5C2E12"/><rect x="48" y="78" width="124" height="9" fill="#F4D9A8"/><circle cx="110" cy="40" r="13" fill="#D98E26"/><path d="M104 34q6-8 14-4" stroke="#7A9A3D" stroke-width="4" fill="none" stroke-linecap="round"/></svg>',
+  mille:'<svg viewBox="0 0 220 130"><rect x="46" y="40" width="128" height="66" rx="8" fill="#FFF8EC"/><rect x="46" y="40" width="128" height="20" rx="8" fill="#FFFFFF"/><path d="M58 50q14-8 26 0t26 0 26 0 26 0" stroke="#5C2E12" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="46" y="76" width="128" height="8" fill="#F4D9A8"/><rect x="46" y="94" width="128" height="8" fill="#E8A33D"/></svg>',
+  croissant:'<svg viewBox="0 0 220 130"><path d="M40 84q-8-34 30-44 14-16 40-16t40 16q38 10 30 44-24 12-42-2-14 10-28 10t-28-10q-18 14-42 2z" fill="#E8A33D"/><path d="M82 40q-8 26 0 48M138 40q8 26 0 48" stroke="#B96F14" stroke-width="5" fill="none" stroke-linecap="round"/></svg>',
+  petitfour:'<svg viewBox="0 0 220 130"><g fill="#B96F14"><circle cx="72" cy="66" r="30"/><circle cx="148" cy="66" r="30"/></g><g fill="#8A4B1F"><circle cx="72" cy="66" r="21"/><circle cx="148" cy="66" r="21"/></g><ellipse cx="72" cy="60" rx="7" ry="11" fill="#F4D9A8"/><ellipse cx="148" cy="60" rx="7" ry="11" fill="#F4D9A8"/></svg>',
+  makrouth:'<svg viewBox="0 0 220 130"><g><rect x="44" y="42" width="58" height="52" rx="9" fill="#D98E26" transform="rotate(-8 73 68)"/><rect x="118" y="42" width="58" height="52" rx="9" fill="#E8A33D" transform="rotate(8 147 68)"/></g><g fill="#5C2E12"><circle cx="66" cy="60" r="3"/><circle cx="82" cy="74" r="3"/><circle cx="140" cy="60" r="3"/><circle cx="156" cy="76" r="3"/></g></svg>',
+  makloub:'<svg viewBox="0 0 220 130"><path d="M36 88a74 52 0 0 1 148 0z" fill="#F4BE63"/><path d="M36 88h148" stroke="#B96F14" stroke-width="7" stroke-linecap="round"/><circle cx="82" cy="66" r="6" fill="#C4520A"/><circle cx="118" cy="56" r="6" fill="#7A9A3D"/><circle cx="148" cy="70" r="5" fill="#FFF3D6"/></svg>',
+  daraa:'<svg viewBox="0 0 220 130"><path d="M74 24h72l7 84a8 8 0 0 1-8 8H75a8 8 0 0 1-8-8z" fill="#FBE3EE"/><path d="M74 24h72l2 22H72z" fill="#E86A17"/><circle cx="94" cy="66" r="8" fill="#7A9A3D"/><circle cx="118" cy="60" r="7" fill="#B96F14"/><circle cx="106" cy="84" r="8" fill="#F5B301"/><circle cx="128" cy="86" r="6" fill="#8A4B1F"/></svg>',
+  schar:'<svg viewBox="0 0 220 130"><rect x="58" y="22" width="104" height="92" rx="10" fill="#F5B301"/><rect x="58" y="22" width="104" height="30" rx="10" fill="#1D5FA8"/><text x="110" y="44" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="800" font-size="19" fill="#fff">Schär</text><text x="110" y="82" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="700" font-size="13" fill="#2B1A0E">SANS GLUTEN</text></svg>'
+
+};
+const PRODUCTS = [
+  {id:"baguette", name:"Baguette sans gluten", desc:"Croûte dorée, mie légère qui ne s'émiette pas. Le pain du quotidien, enfin sans gluten.", price:3, cat:"pains", tag:"Best-seller", bg:"#FFF1D6"},
+  {id:"mini", name:"Mini pain sans gluten", desc:"Petits pains moelleux, parfaits pour le petit-déjeuner et les sandwichs.", price:3, cat:"pains", tag:"", bg:"#FFE8C7"},
+  {id:"croissant", name:"Croissant sans gluten", desc:"Feuilleté doré, nature ou au chocolat, comme à la boulangerie.", price:3.5, cat:"pains", tag:"", bg:"#FFF1D6"},
+  {id:"fricassee", name:"Fricassée sans gluten", desc:"Le fricassé tunisien au thon, œuf et pomme de terre, en version sans gluten.", price:4.5, cat:"sale", tag:"Salé", bg:"#FFE8C7"},
+  {id:"makloub", name:"Makloub sans gluten", desc:"Makloub généreux et fondant, préparé sur commande.", price:9, cat:"sale", tag:"Sur commande", bg:"#FFF1D6"},
+  {id:"youyou", name:"Youyou sans gluten", desc:"Les youyous tunisiens dorés et fondants, en version sans gluten.", price:6, cat:"douceurs", tag:"Douceur", bg:"#FFE8C7"},
+  {id:"gateau", name:"Gâteau sans gluten sans sucre", desc:"Gâteau fondant au chocolat et noisettes, sans gluten et sans sucre.", price:6.5, cat:"douceurs", tag:"Sans sucre", bg:"#FFF1D6"},
+  {id:"mille", name:"Millefeuille sans gluten", desc:"Feuilletage croustillant, crème légère, glaçage marbré au chocolat.", price:4.5, cat:"douceurs", tag:"Vendredi", bg:"#FFE8C7"},
+  {id:"petitfour", name:"Petit four aux amandes (100g)", desc:"Petits fours fondants aux amandes, sans gluten et sans sucre.", price:7, cat:"douceurs", tag:"Sans sucre", bg:"#FFF1D6"},
+  {id:"makrouth", name:"Makrouth sans gluten (100g)", desc:"Makrouth traditionnel aux dattes, en version sans gluten.", price:3.7, cat:"douceurs", tag:"", bg:"#FFE8C7"},
+  {id:"mix", name:"MIX TOUT USAGE SANS GLUTEN", desc:"Le mix pour réussir pains, gâteaux et pâtes à la maison.", price:12, cat:"epicerie", tag:"À la maison", bg:"#FFF1D6"},
+  {id:"daraa", name:"Daraa sans gluten aux fruits secs", desc:"درع بدون قلوتان بالفاكية — sorgho sans gluten aux fruits secs.", price:7.8, cat:"epicerie", tag:"", bg:"#FFE8C7"},
+  {id:"schar", name:"Pâtes & farine Schär sans gluten", desc:"Spaghetti, fusilli, penne et farine pâtisserie Schär, en stock.", price:7.5, cat:"epicerie", tag:"En stock", bg:"#FFF1D6"}
+];
+const cart = {};
+const grid = document.getElementById("grid");
+const fmt = n => n.toFixed(2).replace(/\.00$/,"").replace(".",",") + " DT";
+
+function render(cat){
+  grid.innerHTML = "";
+  PRODUCTS.filter(p => cat === "all" || p.cat === cat).forEach(p => {
+    const q = cart[p.id] || 0;
+    const el = document.createElement("article");
+    el.className = "card" + (q ? " incart" : "");
+    el.innerHTML =
+      '<div class="art" style="background:' + p.bg + '">' + (p.tag ? '<span class="tag">' + p.tag + "</span>" : "") + ART[p.id] + "</div>" +
+      '<div class="body"><h3>' + p.name + "</h3><p>" + p.desc + "</p>" +
+      '<div class="row"><span class="price">' + p.price + ' <small>DT</small></span>' +
+      '<button class="add" data-add="' + p.id + '">Ajouter</button>' +
+      '<span class="qty"><button data-dec="' + p.id + '">−</button><b>' + q + '</b><button data-inc="' + p.id + '">+</button></span>' +
+      "</div></div>";
+    grid.appendChild(el);
+  });
+}
+function totals(){
+  let count = 0, sum = 0;
+  PRODUCTS.forEach(p => { const q = cart[p.id] || 0; count += q; sum += q * p.price; });
+  return {count, sum};
+}
+function refresh(){
+  const {count, sum} = totals();
+  document.getElementById("count").textContent = PRODUCTS.length + " articles";
+  document.getElementById("bar").classList.toggle("show", count > 0);
+  document.getElementById("barTotal").textContent = fmt(sum);
+  document.getElementById("barCount").textContent = count + (count > 1 ? " articles" : " article");
+  render(document.querySelector("#tabs .on").dataset.cat);
+}
+let toastTimer;
+function toast(msg){
+  const t = document.getElementById("toast");
+  t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), 1600);
+}
+grid.addEventListener("click", e => {
+  const add = e.target.dataset.add, inc = e.target.dataset.inc, dec = e.target.dataset.dec;
+  if (add) { cart[add] = 1; toast("Ajouté au panier"); }
+  if (inc) cart[inc]++;
+  if (dec) { cart[dec]--; if (cart[dec] <= 0) delete cart[dec]; }
+  if (add || inc || dec) refresh();
+});
+document.getElementById("tabs").addEventListener("click", e => {
+  if (!e.target.dataset.cat) return;
+  document.querySelectorAll("#tabs button").forEach(b => b.classList.toggle("on", b === e.target));
+  render(e.target.dataset.cat);
+});
+
+let mode = "Livraison Kasserine centre";
+const sheet = document.getElementById("sheet");
+function renderSheet(){
+  const {sum} = totals();
+  const del = DELIVERY;
+  let html = "";
+  PRODUCTS.forEach(p => {
+    const q = cart[p.id] || 0;
+    if (q) html += '<div class="line"><span>' + q + " × " + p.name + "</span><b>" + fmt(q * p.price) + "</b></div>";
+  });
+  html += '<div class="line"><span>' + mode + "</span><b>" + (del ? fmt(del) : "Gratuit") + "</b></div>";
+  html += '<div class="line total"><span>Total à payer</span><b>' + fmt(sum + del) + "</b></div>";
+  document.getElementById("lines").innerHTML = html;
+  document.getElementById("addrLabel").textContent = mode.startsWith("Livraison") ? "Adresse de livraison" : "Note (optionnel)";
+}
+document.getElementById("openSheet").onclick = () => { renderSheet(); sheet.classList.add("open"); };
+document.getElementById("closeSheet").onclick = () => sheet.classList.remove("open");
+sheet.addEventListener("click", e => { if (e.target === sheet) sheet.classList.remove("open"); });
+document.getElementById("seg").addEventListener("click", e => {
+  if (!e.target.dataset.mode) return;
+  mode = e.target.dataset.mode; DELIVERY = Number(e.target.dataset.fee||0);
+  document.querySelectorAll("#seg button").forEach(b => b.classList.toggle("on", b === e.target));
+  renderSheet();
+});
+document.getElementById("send").onclick = () => {
+  const {sum} = totals();
+  const del = DELIVERY;
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const addr = document.getElementById("addr").value.trim();
+  let msg = "Bonjour Tout Sans Gluten, je veux commander :\n";
+  PRODUCTS.forEach(p => {
+    const q = cart[p.id] || 0;
+    if (q) msg += "• " + q + " × " + p.name + " — " + fmt(q * p.price) + "\n";
+  });
+  msg += mode + " : " + (del ? fmt(del) : "Gratuit") + "\n";
+  msg += "Total : " + fmt(sum + del) + "\n";
+  if (name) msg += "Nom : " + name + "\n";
+  if (phone) msg += "Téléphone : " + phone + "\n";
+  if (addr) msg += (mode.startsWith("Livraison") ? "Adresse : " : "Note : ") + addr;
+  window.open("https://wa.me/" + WA + "?text=" + encodeURIComponent(msg), "_blank");
+};
+refresh();
+</script>
+</body>
+</html>
